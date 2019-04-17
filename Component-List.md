@@ -1,5 +1,3 @@
-# Fabrikate Components
-
 A list of ready to use Fabrikate components.
 
 | Component               | Repo                                                                |
