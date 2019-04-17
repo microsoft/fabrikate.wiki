@@ -1,0 +1,13 @@
+# Fabrikate Components
+
+A list of ready to use Fabrikate components.
+
+| Component               | Repo                                                                |
+| ----------------------- | ------------------------------------------------------------------- |
+| Cloud Native            | https://github.com/timfpark/fabrikate-cloud-native/                 |
+| EFK                     | https://github.com/timfpark/fabrikate-elasticsearch-fluentd-kibana/ |
+| Istio                   | https://github.com/evanlouie/fabrikate-istio/                       |
+| Jaeger                  | https://github.com/bnookala/fabrikate-jaeger/                       |
+| Linkerd2                | https://github.com/edaena/fabrikate-linkerd                         |
+| Production Cluster Demo | https://github.com/Microsoft/fabrikate-production-cluster-demo/     |
+| Prometheus/Grafana      | https://github.com/timfpark/fabrikate-prometheus-grafana/           |
