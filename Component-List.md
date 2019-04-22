@@ -17,5 +17,5 @@ These components are under development.
 
 | Component               | Repo                                                                |
 | ----------------------- | ------------------------------------------------------------------- |
-| Traefik            | https://github.com/evanlouie/fabrikate-traefik-istio|
-| Traefik/Istio           | https://github.com/evanlouie/fabrikate-traefik-istio             |
+| Traefik                 | https://github.com/evanlouie/fabrikate-traefik                      |
+| Traefik/Istio           | https://github.com/evanlouie/fabrikate-traefik-istio                |
