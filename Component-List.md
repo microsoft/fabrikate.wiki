@@ -9,6 +9,7 @@ A list of ready to use Fabrikate components.
 | Linkerd2                | https://github.com/edaena/fabrikate-linkerd                         |
 | Production Cluster Demo | https://github.com/Microsoft/fabrikate-production-cluster-demo/     |
 | Prometheus/Grafana      | https://github.com/timfpark/fabrikate-prometheus-grafana/           |
+| Project Jackson         | https://github.com/Microsoft/fabrikate-entref-spring-boot
 
 
 
