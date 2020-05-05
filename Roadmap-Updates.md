@@ -1,4 +1,4 @@
-# 2020-05-01 - Road to Helm 3 and v1/v2
+# 2020-05-01 - Road to Helm 3 and `v1`/`v2`
 
 Hi all! It's been a while since we've done a release of Fabrikate and I know
 that many of you are eager/kean to know updates/road-map/status of the project.
