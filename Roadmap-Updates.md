@@ -41,10 +41,11 @@ Once this is unblocked, we will maintain **Helm 3 support in `v2.x.x`** and
 
 As alluded to above, we will maintain 2 versions of Fabrikate:
 
-| Fabrikate | Helm | Support                                                                                      |
-| --------- | ---- | -------------------------------------------------------------------------------------------- |
-| `v1`      | `v2` | Bug-fixes and high priority features (all fixes/features here will also be included in `v2`) |
-| `v2`      | `v3` | Full                                                                                         |
+| Fabrikate | Branch    | Helm | Support                                                                                      |
+| --------- | --------- | ---- | -------------------------------------------------------------------------------------------- |
+| `v1`      | `develop` | `v2` | Bug-fixes and high priority features (all fixes/features here will also be included in `v2`) |
+| `v2`      | `helm2`   | `v3` | Full                                                                                         |
+| `v2`      | `master`  | `v3` | Tagged releases off of `develop`                                                             |
 
 With the eventual goal to deprecate `v1` once the sister
 [Bedrock project](https://github.com/microsoft/bedrock/) is fully migrated to
